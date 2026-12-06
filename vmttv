@@ -410,7 +410,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 #KODIPROP:inputstream.adaptive.license_key=ca0576ec419f490789860894bb50c977:25d2e703eee38718240e7038d1908fef
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
-https://qipmgzougxliv.vcdn.cloud/app/stream/chunklist_1_video_7930408358254892257_llhls.m3u8
+https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 #EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/06/0c7702c8-3fe1-49b7-a988-8e7197fad082-612.png&width=1280", Swiss Stage - AIC 2026 | 06/12/2026
 https://live-event.vtvdigital.vn/live/sk_zMOuM9gh4snyr6NnBd44ONO6kHoo2nJi/1080p.m3u8
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
