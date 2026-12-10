@@ -415,6 +415,10 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/10/d4d53c73-f4e0-4e48-ac35-c5144839c1ed-1796872859139_7581372634898685763_g8216190019733878640_0de6f45ee66bb58bd25c964925fe58f5.jpg&width=1920", Trải nghiệm tại Triển lãm Quốc Phòng quốc tế Việt Nam 2026
+https://live-event.vtvdigital.vn/live/sk_ELRZPQtmIDNJ93upfQC0VJjZNVnNqI4A/1080p.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/10/3c537631-60aa-4825-84ea-d9d5c977c2a5-THUMB-VTVGo-TR-C-LIVE.jpg&width=1920", Livestream: Đột quỵ và nhồi máu cơ tim: Công nghệ cao tầm sát toàn diện
+https://live-event.vtvdigital.vn/live/sk_aAcCC9Q7wTodDkkWk6bZH3DBowvzzKDl/1080p.m3u8
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
