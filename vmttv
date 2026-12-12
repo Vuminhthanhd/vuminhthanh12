@@ -169,7 +169,7 @@ https://rumble.com/hls-vod/AzEbHVZcyv8/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=421e6c1eaa0c5277a96f2cb96b4009d5:
+#KODIPROP:inputstream.adaptive.license_key=421e6c1eaa0c5277a96f2cb96b4009d5:d0c02d5aac73b0ed75797a70d0273c31
 #EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -256,7 +256,7 @@ https://vmttv.dpdns.org/tv360/?id=tv360-15
 https://freem3u.xyz/api/live/play.m3u8?vid=9904
 #EXTINF:-1 tvg-id="tv360live1" group-title="Sự Kiện TV360" tvg-logo="https://img-evg1.tv360.vn/image1/2026/11/13/14/1794555156822/96350250891c_640_360.png", TV360 Livestream 01
 https://vmttv.dpdns.org/tv360/?id=livestream-01
-#EXTINF:-1 tvg-id="tv360live2" group-title="Sự Kiện TV360"
+#EXTINF:-1 tvg-id="tv360live2" group-title="Sự Kiện TV360" tvg-logo="
 #EXTINF:-1 tvg-id="360phimviet" group-title="Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549899305/f54a93a767c5_640_360.png", 360 Phim Việt
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=phim-viet
@@ -323,7 +323,7 @@ https://vmttv.dpdns.org/tv360/?id=360-golf
 #EXTINF:-1 tvg-id="360tennis" group-title="Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/15/177632805669/a8c9881d6b08_640_360.png", 360 Tennis
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-tennis
-#EXTINF:-1 tvg-id="group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 1
+#EXTINF:-1 tvg-id="vtvprime1" group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -423,6 +423,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 #EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/content/2026/12/12/46fb8594-ad02-440d-9b1d-4a6421d7cded-THUMB-BONG-BAN-DONG-DOI-6--2560x1440.jpg&width=1920", Hạng phong trào Pickleball VTV Cup 2026 | Vòng bảng và vòng loại trực tiếp - Chiều 12/12/2026
 https://events.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
@@ -673,7 +674,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=53
 https://freem3u.xyz/api/live/play.m3u8?vid=255
 #EXTINF:-1 tvg-id="dongnai3" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/ĐNNRTV3.png", ĐNNRTV3 - Báo và PTTH Đồng Nai
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
+https://247.dpdns.org/ShortLink/dnnrtv3
 #EXTINF:-1 tvg-id="hanoi1" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/H1.jpg", H1 - Báo và PTTH Hà Nội
 https://freem3u.xyz/api/live/play.m3u8?vid=33
 #EXTINF:-1 tvg-id="hanoi2" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/H2.jpg", H2 - Báo và PTTH Hà Nội
