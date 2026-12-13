@@ -423,8 +423,8 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
-#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/12/848cda53-48bd-45bc-a692-bfd3970176d0-12_12.png&width=1920", Swiss Stage - AIC 2026 | 12/12/2026
-https://live-event.vtvdigital.vn/live/sk_CDaUpFwfV4oMtCyXXwYRLCd68QVVaQ83/1080p.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/content/2026/12/12/c20bc14a-46ff-4030-ad9d-6e465609c4be-THUMB-BONG-BAN-DONG-DOI-9--2560x1440.jpg&width=1920", Hạng chuyên nghiệp Pickleball VTV Cup 2026 | Vòng bảng và vòng loại trực tiếp - Sáng 13/12/2026
+
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
