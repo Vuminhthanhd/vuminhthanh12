@@ -176,6 +176,7 @@ https://a.kvp1202.com/20261127/p8eHTTmV/3500kb/hls/index.m3u8
 #EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://images.fptplay53.net/media/OTT_ECS/2026/11/26/thebride20251920x1080_1795696106220.jpg", Cô Dâu Ma
 https://rumble.com/hls-vod/m5HKZ9aL3ds/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://img-evg1.tv360.vn/image1/2026/12/01/15/1ebc4b66/1ebc4b66-b66e-4612-9b0d-7cc55a65606f_640_360.jpg", Cảm Ơn Người Đã Thức Cùng Tôi
+
 #EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -420,7 +421,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS4/Live_DASHDRM/SKSS4.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ca0576ec419f490789860894bb50c977:25d2e703eee38718240e7038d1908fef
 https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
-#EXTINF:-1 tvg-id="group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 16
+#EXTINF:-1 tvg-id="vtvprime16" group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 16
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -430,8 +431,8 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 #EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/20/224268e8-fa4d-4e37-9afb-b10e64f72153-20-12.png&width=1920", Vòng Tứ Kết - AIC 2026 | 20/12/2026
 https://live-event.vtvdigital.vn/live/sk_lybL68R4NiIvh7hAxvKSVBmYvgnP95wp/1080p.m3u8
-#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/20/f22a6ee2-a319-42cb-8ef1-0e7623dff714-toa-2.jpg&width=1920", Tọa độ việc làm - Tập 19 Ngành Kinh doanh số toàn cầu – Cơ hội bứt phá hay cuộc chơi đào thải
-https://live-event.vtvdigital.vn/live/sk_DQWRZfvXyMIlo7TGZIIl3aB77AHzmEkc/1080p.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/20/dc0eac4c-32e6-4844-b621-4d618bea3ef8-SPOTLIGHT-1.jpg&width=1920", Đại nhạc hội V Concert 2026 - Trái tim phương Nam
+https://live-event.vtvdigital.vn/live/sk_y9qUknRZRfAVYYay2rzkZl4pIq4S2ud9/1080p.m3u8
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
@@ -570,7 +571,8 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv12-b0d6c023
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://tv.vietanhtv.top/sctv/tv.php?id=sctv13-67f88fcb
 #EXTINF:-1 tvg-id="sctv14hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/sctv14.png", SCTV14
-https://vmttv.dpdns.org/VTVGo/?sctv14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
 #EXTINF:-1 tvg-id="sctv15hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/SCTV15.png", SCTV15
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
