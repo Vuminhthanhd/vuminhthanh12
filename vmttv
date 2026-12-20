@@ -428,6 +428,8 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/content/2026/12/19/eeaa8441-561d-4b6e-9af7-cdf4ba50e2be-Chien-binh-sao-vang_VTVgo_Thumnail-2560x1440.jpg&width=1920", Truyền hình trực tiếp: Giải đua Chiến binh Sao Vàng VTV8, Hữu Liên 2026 – Chạy bộ và Đạp xe địa hình
+https://events.vtvdigital.vn/livestream/vtv8_livestream-1080p.m3u8
 #EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
