@@ -430,7 +430,10 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 
-#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/21/2f317e9b-9981-4b39-8beb-1799f51af798-live-tr-a-21-12.jpg&width=1920", 
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/21/2f317e9b-9981-4b39-8beb-1799f51af798-live-tr-a-21-12.jpg&width=1920", Livestream: Bệnh lý tử cung, buồng trứng và khả năng sinh sản Điều trị thế nào để sớm đón con
+https://live-event.vtvdigital.vn/live/sk_aH5qfr6WPpn6hc8BuR0Tlsq7UMn2aC1p/1080p.m3u8
+#EXTINF:-1 group-title="Sự Kiện VTVGo" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/event/2026/12/21/45648c03-c226-4149-b2d2-b9b8cbae9bdf-2aOboRKzlRil38rMUxlJYqb8PGZr0czGytF3ZNya.jpg&width=1920", Đi tìm điểm cân bằng
+
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/1.png?w=800&fit=scale-down&q=85", VTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=2
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
