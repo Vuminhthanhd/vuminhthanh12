@@ -995,10 +995,10 @@ http://118.107.85.5:1935/radio/dongnai_aac/playlist.m3u8
 https://64d0d74b76158.streamlock.net/THDTR/thdtradio/chunklist.m3u8
 #EXTINF:-1 tvg-id="hanoi90" group-title="Radio" tvg-logo="https://image.voh.com.vn/voh/image/2024/03/08/dai-ha-noi-5_90mhz---3-01-111825.jpg", Hà Nội FM 90
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=9905
+https://s1-vnpthcm-cdn.sohatv.vn/live/pull/e1Gfed5kRrNHcJOT/hanoi-online-live/7PmmRMtYiIee2tzI/337a54767a7233703637564336316a6dffb530c14a75db9f92a5e7110174e9f35d98220c292f56f8539ed6d2e4f7efa9215e0bcb95bd2575d35d540bde1566c573b98cd6d23242fb90899c5d94bdee3c2f70cf7cf1cc02030be0633d4e28ef69db24e5ec8c1c64e912a8034150d7cb276f9a12de686d14d2da2e04de07a2610ae4304426dc330ae565f33783bd7d27995419e7c6617277d53d3cca3980f4ccfa2df11cd27e58052626541df84a2c51165488e4a2cf63009a6db95e1d1da44362/144.m3u8
 #EXTINF:-1 tvg-id="hanoi96" group-title="Radio" tvg-logo="https://image.voh.com.vn/voh/image/2024/03/08/dai-ha-noi-5_96mhz--3-01-111727.jpg?w=450&h=270", Hà Nội FM 96
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=9906
+https://vmttv.dpdns.org/tv360/mpd.php?id=9906
 #EXTINF:-1 tvg-id="hatinhradio" group-title="Radio" tvg-logo="https://hatinhtv.vn/Media/FileManager/thumbbht/2cc3530c808035de6c91.jpg", Hà Tĩnh
 https://wse.hatinhtv.net/radio/voht/playlist.m3u8
 #EXTINF:-1 tvg-id="hungyenradio" group-title="Radio" tvg-logo="http://hungyentv.vn//templates/frontend/hytv/Assets/img/backgroud-radio.jpg", Hưng Yên
