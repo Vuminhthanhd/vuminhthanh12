@@ -177,7 +177,7 @@ https://a.kvp1202.com/20261127/p8eHTTmV/3500kb/hls/index.m3u8
 https://rumble.com/hls-vod/m5HKZ9aL3ds/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://img-evg1.tv360.vn/image1/2026/12/01/15/1ebc4b66/1ebc4b66-b66e-4612-9b0d-7cc55a65606f_640_360.jpg", Cảm Ơn Người Đã Thức Cùng Tôi
 https://a.kvp1202.com/20261206/2wHpTWZO/3500kb/hls/index.m3u8
-#EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="
+#EXTINF:-1 group-title="LIVE EVENTS 🔴" tvg-logo="https://img-evg1.tv360.vn/image1/2026/12/02/12/657ddf2f/657ddf2f-43a3-4f8b-8a67-89b8c177273a_640_360.jpg",
 #EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
