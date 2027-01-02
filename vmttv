@@ -438,13 +438,13 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 #EXTINF:-1 tvg-id="fpt-event-su-kien-28" group-title="Sự Kiện FPT PLAY" tvg-logo="https://images.fptplay53.net/media/home_event/OTT_ECS/2026/12/30/thumbnail-live_1798625881055.jpg", Sự Kiện 1
 https://flive-llc.fptplay53.net/live/media/su-kien-01/hls_avc_v6/index.m3u8
-#EXTINF:-1 tvg-id="
+#EXTINF:-1 tvg-id="fpt-event-event-18" group-title="Sự Kiện FPT PLAY" tvg-logo="https://images.fptplay53.net/media/home_event/OTT_ECS/2026/12/30/thumbnail-live_1798626042973.jpg",
 #EXTINF:-1 tvg-id="fptplayttgt" group-title="CHUỖI NỘI DUNG FPT PLAY" tvg-logo="https://images.fptplay53.net/media/channels/OTT_ECS/2026/09/22/fill-bg-logo-410x230_1790071429252.jpg", FPT PLAY CHUỖI THỂ THAO GIẢI TRÍ
 udp://@225.1.1.2:30120
 #EXTINF:-1 tvg-id="vtvgo-fast-vui-ve" group-title="CHUỖI NỘI DUNG VTVGO" tvg-logo="
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2027-01-02/1.png?w=800&fit=scale-down&q=85", VTV1
 https://flive-llc.fptplay53.net/live/media/vtv1/live247-hls-avc-192/vtv1-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
-#EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/2.png?w=800&fit=scale-down&q=85", VTV2
+#EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2027-01-02/2.png?w=800&fit=scale-down&q=85", VTV2
 https://flive-llc.fptplay53.net/live/media/vtv2/live247-hls-avc-192/vtv2-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
 #EXTINF:-1 tvg-id="vtv3hd" group-title="VTV" tvg-logo="https://epg-images.vthanhchannel.workers.dev/image/2026-09-17/3.png?w=800&fit=scale-down&q=85", VTV3
 https://flive-llc.fptplay53.net/live/media/vtv3/live247-hls-avc-192/vtv3-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
